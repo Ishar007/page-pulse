@@ -158,43 +158,21 @@ GitHub Actions automatically:
 
 # 📸 Screenshots
 
-> Add your screenshots inside an `assets` folder.
-
 ### API Response
 
-```text
-assets/api-response.png
-```
-
-```md
 ![API Response](assets/api-response.png)
-```
 
 ---
 
 ### GitHub Actions
 
-```text
-assets/github-actions.png
-```
-
-```md
 ![GitHub Actions](assets/github-actions.png)
-```
 
 ---
 
 ### Render Deployment
 
-```text
-assets/render-deployment.png
-```
-
-```md
 ![Render Deployment](assets/render-deployment.png)
-```
-
----
 
 # 🚀 Future Improvements
 

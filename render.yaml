@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: page-pulse
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true
+
+    envVars:
+      - key: PORT
+        value: 5000
+
+      - key: REQUEST_TIMEOUT
+        value: 10000
+
+      - key: CACHE_TTL
+        value: 300
+
+      - key: MAX_CONCURRENT
+        value: 20

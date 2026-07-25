@@ -71,6 +71,15 @@ page-pulse/
 │   ├── tests/
 │   └── utils/
 │
+├── Task-B/
+│   ├── Task-B-Architecture.md
+│   ├── Technology-Decision-Record.md
+│   ├── Failure-Mode-Analysis.md
+│   ├── Observability-and-Rollback.md
+│   └── diagrams/
+│       └── architecture-diagram.png
+│
+├── assets/
 ├── server.js
 ├── package.json
 ├── render.yaml
@@ -186,6 +195,20 @@ GitHub Actions automatically:
 - Dashboard & Analytics
 
 ---
+
+## 📚 Task B – System Design Documents
+
+This repository also includes the design documentation required for **Task B** of the assignment.
+
+- 📄 [Task B Architecture](Task-B/Task-B-Architecture.md)
+- 📄 [Technology Decision Record](Task-B/Technology-Decision-Record.md)
+- 📄 [Failure Mode Analysis](Task-B/Failure-Mode-Analysis.md)
+- 📄 [Observability and Rollback Plan](Task-B/Observability-and-Rollback.md)
+
+The documents describe the system architecture, scalability strategy, technology choices, failure handling, observability, and operational planning for a production-ready Page Pulse service.
+
+---
+
 
 # 👨‍💻 Author
 

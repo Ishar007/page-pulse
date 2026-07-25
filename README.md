@@ -6,6 +6,11 @@ A production-ready backend REST API built with **Node.js** and **Express.js** th
 
 ---
 
+![Node.js](https://img.shields.io/badge/Node.js-20.x-green)
+![Express](https://img.shields.io/badge/Express-Backend-blue)
+![Jest](https://img.shields.io/badge/Tested-Jest-red)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
 # 🌐 Live API
 
 **Render Deployment**
@@ -196,16 +201,31 @@ GitHub Actions automatically:
 
 ---
 
-## 📚 Task B – System Design Documents
+## 📚 Task B – System Design & Architecture
 
-This repository also includes the design documentation required for **Task B** of the assignment.
+This repository includes the complete design documentation required for **Task B** of the Digital Heroes Software Development assignment.
+
+### Documents
 
 - 📄 [Task B Architecture](Task-B/Task-B-Architecture.md)
 - 📄 [Technology Decision Record](Task-B/Technology-Decision-Record.md)
 - 📄 [Failure Mode Analysis](Task-B/Failure-Mode-Analysis.md)
 - 📄 [Observability and Rollback Plan](Task-B/Observability-and-Rollback.md)
 
-The documents describe the system architecture, scalability strategy, technology choices, failure handling, observability, and operational planning for a production-ready Page Pulse service.
+### Architecture Diagram
+
+- 🏗️ [System Architecture Diagram](Task-B/diagrams/architecture-diagram.png)
+
+### Highlights
+
+- Designed to support **10,000 audits per day**
+- Handles **500 concurrent requests**
+- Stateless API architecture for horizontal scaling
+- Redis-based distributed caching strategy
+- RabbitMQ for asynchronous job processing
+- PostgreSQL for persistent audit storage
+- Prometheus & Grafana for monitoring
+- 99.9% availability target with rollback and observability planning
 
 ---
 

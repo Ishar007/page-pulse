@@ -1,15 +1,14 @@
 # 🚀 Page Pulse – Production-grade URL Audit Service
 
 ![CI](https://github.com/Ishar007/page-pulse/actions/workflows/ci.yml/badge.svg)
-
-A production-ready backend REST API built with **Node.js** and **Express.js** that audits websites by validating URLs, fetching metadata, measuring response time, caching results, and exposing a scalable API.
-
----
-
 ![Node.js](https://img.shields.io/badge/Node.js-20.x-green)
 ![Express](https://img.shields.io/badge/Express-Backend-blue)
 ![Jest](https://img.shields.io/badge/Tested-Jest-red)
 ![License](https://img.shields.io/badge/License-MIT-yellow)
+
+A production-ready backend REST API built with **Node.js** and **Express.js** that audits websites by validating URLs, fetching metadata, measuring response time, caching results, and exposing a scalable API.
+
+---
 
 # 🌐 Live API
 
